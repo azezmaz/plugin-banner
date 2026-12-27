@@ -1,27 +1,47 @@
 {
-  "version": "2026.12.27.17",
+  "version": "2026.12.27.18",
   "assets_pack": "assets.zip",
-  "sha256": "d8fa0f8078efc0e870a8f27fdc0bf27667241a77d91a30bb026553ac4726b4cb",
+  "sha256": "a64d88840a327b5daf404096b7e2875e5c2131e06d276b247b2d83c314188ce4",
   "assets_packs": [
     {
       "name": "assets.zip",
-      "sha256": "d8fa0f8078efc0e870a8f27fdc0bf27667241a77d91a30bb026553ac4726b4cb"
+      "sha256": "a64d88840a327b5daf404096b7e2875e5c2131e06d276b247b2d83c314188ce4"
     },
     {
       "name": "assets2.zip",
-      "sha256": "b9063a670b13f843b4785e6d7b7f68452c71e1c9c1b7be42efa27d2244b71b12"
+      "sha256": "01035eb24c9bbfac7f00c9c5caa637a2b33d2da44fb3dfcf404ac116fbed09ec"
     },
     {
       "name": "assets3.zip",
-      "sha256": "2af214c78589aff8f47deadc7b082f860b8c7a4ccad5346dd9617fef9524cb8b"
+      "sha256": "3d7ddef17174463c1b8e8ecdf5d74244dc8217da26b66910e84871332cd09e87"
     },
     {
       "name": "assets4.zip",
-      "sha256": "11cbdc230318591c3e784ff93d77f167426db815b889233d61a7538905a6f8d7"
+      "sha256": "58c2cb99b27cb3bc3d5ed1bd1f3074c01353d60425cd41bf4d79631dadead265"
+    },
+    {
+      "name": "assets5.zip",
+      "sha256": "e5b776ef8638ef5c553ed81818dbf5ee47d948359c64e13b0f7d1c5cb760d171"
+    },
+    {
+      "name": "assets6.zip",
+      "sha256": "5d6e3438437a968c1caea9fa8133fb77c742cf00d58e7a8e8483487050ca2b7e"
+    },
+    {
+      "name": "assets7.zip",
+      "sha256": "34bda8cde65872ef9a0d1ccbc60ff18380ee0e5294474d507b4a926d065b32af"
+    },
+    {
+      "name": "assets8.zip",
+      "sha256": "2fb846f5be25c84b9ee77b2c95faa3d1979897c02b1888acc4842b1207927ba8"
+    },
+    {
+      "name": "assets9.zip",
+      "sha256": "2b2904a6a57e38d662f4518ee6cb016717c31cfeaf34ec47050c3c669cc9dd25"
     }
   ],
-  "program_version": "2026.12.27.17",
+  "program_version": "2026.12.27.18",
   "program_pack": "program.zip",
-  "program_sha256": "5bbce3df3a5e70371e4d18286f2486cc0ef843f77de8351b304957e78203272e",
+  "program_sha256": "06042563c2bd2baf6f38e16f72e9ef33b8af075117e8ecd4958103bb55bef61d",
   "notes": "Update aset, font, dan program plugin."
 }
