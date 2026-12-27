@@ -1,59 +1,63 @@
 {
-  "version": "2026.12.27.27",
+  "version": "2026.12.27.28",
   "assets_pack": "assets.zip",
-  "sha256": "7d10064a11c173f47ea8e18e7769d0226fade5d6c0a6acf56aab19d8faaeeb68",
+  "sha256": "c48d564c7c219b52fb811f3147c4cb2205c9a03a6c6579765a59f7c3ee95ba00",
   "assets_packs": [
     {
       "name": "assets.zip",
-      "sha256": "7d10064a11c173f47ea8e18e7769d0226fade5d6c0a6acf56aab19d8faaeeb68"
+      "sha256": "c48d564c7c219b52fb811f3147c4cb2205c9a03a6c6579765a59f7c3ee95ba00"
     },
     {
       "name": "assets2.zip",
-      "sha256": "6087d1c7a1e7d9c4a5f9690df27f8384aed6b160211c746674aae91c48a5f69a"
+      "sha256": "23ba7a47dd2fd428328e02d9bd40dd31108c30d93c644f470fc307770172ed02"
     },
     {
       "name": "assets3.zip",
-      "sha256": "f6f2f3efccc647156383fdfdcd8b65f4f1aa6f4c8481be7a41d018358e6e8f6c"
+      "sha256": "de43f2d12b11b085e19e12b5ce590cd0b37849346cf02bfbffc015bcba216023"
     },
     {
       "name": "assets4.zip",
-      "sha256": "51e48271fafa407a3bef6b34dc1f84f5c02adaba792aa2c1d5e2443075ac916d"
+      "sha256": "e3d0088b3f87a6a427c9f9ebf801590e8097e6f56875a74371e6b5ffbd39639c"
     },
     {
       "name": "assets5.zip",
-      "sha256": "fb83f960d20d838e03fd1331feacc5978c38c76a14e2e8b111978a0ce95dce1c"
+      "sha256": "3b0c2b87266f6fcca2193d66a3e75bd823d288c2b5b6f4fb2e70274ad3b4d84c"
     },
     {
       "name": "assets6.zip",
-      "sha256": "cd9a0dc84a3618916508ef724d5e17e3b26dfc2408ce33a85ab53df17109af7b"
+      "sha256": "01035eb24c9bbfac7f00c9c5caa637a2b33d2da44fb3dfcf404ac116fbed09ec"
     },
     {
       "name": "assets7.zip",
-      "sha256": "14a0a38015a93020fd2237285ee702d15226d0e84b36037add67a2a108cba369"
+      "sha256": "124dd9ba2ff98a18ac4a3794affb644bba39583563e0683011e4044ee6a907b9"
     },
     {
       "name": "assets8.zip",
-      "sha256": "7fb15f2e1d3c40483d9f863a8ea9ea65e0733bf6decf61207627de176f3ee106"
+      "sha256": "0435d91462406b0353378bd6f24232c8789826258eb50f8283c2983b7a4c745d"
     },
     {
       "name": "assets9.zip",
-      "sha256": "7081fa6c817b51e4a03e1cc4f4d5a8b396c37a564f5e3026b78f5c5bafb73944"
+      "sha256": "88ba15b714f7f06743695aaadc72b16e3d0f2e5a51112dc896280bb32ed51c0c"
     },
     {
       "name": "assets10.zip",
-      "sha256": "eaf6f059448048fae4a3333f668d2d709c072efac6acf0efdf0526a502c7a239"
+      "sha256": "bd98f18ba116779d989f82ee1fadb8654a2f2f3336487bdc09f46ec8cfad18b7"
     },
     {
       "name": "assets11.zip",
-      "sha256": "920656dbcce2295731411cb5ddafd73a5875447b651d6db16708276e7ccb1db5"
+      "sha256": "9055c55d895fee0ba10573d3079389995c316ac0cc218ed5955d87a90a13adbe"
     },
     {
       "name": "assets12.zip",
-      "sha256": "16c05b15865a99ce202634a3bbcf104177b7501b2cdc439d3a233a84580c63d7"
+      "sha256": "1d59753b9cc720e5526fe05b2723cdf294da072cf8ce47c2b435c0730e0715c9"
+    },
+    {
+      "name": "assets13.zip",
+      "sha256": "b1ade721a98d57f035f82d31ae34c394531258355767893ddcf379060c1c25f2"
     }
   ],
-  "program_version": "2026.12.27.27",
+  "program_version": "2026.12.27.28",
   "program_pack": "program.zip",
-  "program_sha256": "40812910dfd43be29b8e9dcc843c93b84199f60ec0d90ea4b05b66e9531e2182",
+  "program_sha256": "aa2e8146519de718c8f1cd39cfdd9422088d3f8c3e1a19790f6220c326a61804",
   "notes": "Update aset, font, dan program plugin."
 }
