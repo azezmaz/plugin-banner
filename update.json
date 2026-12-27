@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.27.6",
+  "version": "2026.12.27.7",
   "assets_pack": "assets.zip",
-  "sha256": "4bc0e7634a9290b8eb6c43b4c98a05613c3bc56a6680c5ea47231cd9948ecc11",
-  "program_version": "2026.12.27.6",
+  "sha256": "5d7234fc1650deae27ff9568dcfe450499462d425b57223f1f7f10c15d669b9a",
+  "program_version": "2026.12.27.7",
   "program_pack": "program.zip",
-  "program_sha256": "0908bd64a2787b6c09b7580389de65a1ed0f6ffadaab8360b9999347dd211969",
+  "program_sha256": "be9b9a30d6c2290a790b84892036e946b7cfd90a7fc08b5f644ab521bdbf6c48",
   "notes": "Update aset, font, dan program plugin."
 }
