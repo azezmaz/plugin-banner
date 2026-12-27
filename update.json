@@ -40,8 +40,8 @@
       "sha256": "2b2904a6a57e38d662f4518ee6cb016717c31cfeaf34ec47050c3c669cc9dd25"
     }
   ],
-  "program_version": "2026.12.27.18",
+  "program_version": "2026.12.27.19",
   "program_pack": "program.zip",
-  "program_sha256": "06042563c2bd2baf6f38e16f72e9ef33b8af075117e8ecd4958103bb55bef61d",
+  "program_sha256": "65d0ae9e9c9f02ce150df01e13c42cd8278653362eced71e35ef6a6a13f69ef7",
   "notes": "Update aset, font, dan program plugin."
 }
