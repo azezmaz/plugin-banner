@@ -1,6 +1,9 @@
 {
-  "version": "2026.12.27.5",
+  "version": "2026.12.27.6",
   "assets_pack": "assets.zip",
   "sha256": "4bc0e7634a9290b8eb6c43b4c98a05613c3bc56a6680c5ea47231cd9948ecc11",
-  "notes": "Update aset dekorasi, produk, dan style."
+  "program_version": "2026.12.27.6",
+  "program_pack": "program.zip",
+  "program_sha256": "0908bd64a2787b6c09b7580389de65a1ed0f6ffadaab8360b9999347dd211969",
+  "notes": "Update aset, font, dan program plugin."
 }
